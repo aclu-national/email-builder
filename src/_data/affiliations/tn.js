@@ -81,7 +81,7 @@ const data = {
     },
     ed: {
       headshot: '',
-      name: 'Kathy Sinback',
+      name: 'Miriam R. Nemeth',
       pronouns: 'She, her, hers',
       title: 'Executive Director'
     },
@@ -100,17 +100,17 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 3,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclutn.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/ACLUTN',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_tennessee',
     },
@@ -120,17 +120,17 @@ const data = {
       url: 'https://www.threads.net/@aclu_nationwide',
     },
     {
-      rank: 7,
+      rank: 4,
       name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
+      url: 'https://www.tiktok.com/@aclutn'
     },
     {
-      rank: 2,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/aclutn',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }

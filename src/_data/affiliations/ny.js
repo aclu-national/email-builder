@@ -100,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 2,
+      rank: 3,
       name: 'bluesky',
       url: 'https://bsky.app/profile/nyclu.org',
     },
     {
-      rank: 3,
+      rank: 5,
       name: 'facebook',
       url: 'https://facebook.com/NYCLU',
     },
@@ -115,24 +115,24 @@ const data = {
       url: 'https://www.instagram.com/nyclu',
     },
     {
-      rank: 5,
+      rank: 6,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@nyclu',
+    },
+    {
+      rank: 2,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@nyclu_org'
     },
     {
       rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
-      rank: 6,
       name: 'x',
       url: 'https://x.com/nyclu',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/user/nycluclips',
+      url: 'https://www.youtube.com/@nycluorg',
     }
   ],
   website_url: 'https://www.nyclu.org'

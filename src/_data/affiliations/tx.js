@@ -100,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 3,
+      rank: 4,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclutx.bsky.social',
     },
     {
-      rank: 4,
+      rank: 3,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofTexas',
     },
@@ -120,19 +120,19 @@ const data = {
       url: 'https://www.threads.com/@aclutx',
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'x',
       url: 'https://x.com/aclutx',
     },
     {
       rank: 5,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@aclutx',
     }
   ],
   website_url: 'https://www.aclutx.org'

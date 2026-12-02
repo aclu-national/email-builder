@@ -143,6 +143,7 @@ const data = {
       url: 'https://www.youtube.com/aclu',
     }
   ],
+  unsub_url: 'https://aclu.hosted.jacksonriverdev.com/content/email-pref-release-update-your-aclu-action-email-preferences',
   website_url: 'https://www.aclu.org'
 };
 

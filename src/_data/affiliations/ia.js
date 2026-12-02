@@ -102,7 +102,7 @@ const data = {
     {
       rank: 6,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclum.bsky.social',
     },
     {
       rank: 1,
@@ -110,14 +110,14 @@ const data = {
       url: 'https://facebook.com/acluofiowa',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofiowa',
     },
     {
-      rank: 5,
+      rank: 3,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acluofiowa',
     },
     {
       rank: 7,
@@ -125,14 +125,14 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/ACLUiowa',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@acluofiowa',
     }
   ],
   website_url: 'https://www.aclu-ia.org'

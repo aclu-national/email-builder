@@ -102,37 +102,37 @@ const data = {
     {
       rank: 6,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclunc.bsky.social',
     },
     {
       rank: 1,
       name: 'facebook',
-      url: 'https://facebook.com/ACLUNC',
+      url: 'https://www.facebook.com/aclunc',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_nc',
     },
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclu_nc',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@aclu_nc'
     },
     {
       rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
-      rank: 2,
       name: 'x',
       url: 'https://x.com/aclu_nc',
     },
     {
-      rank: 4,
+      rank: 3,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/channel/UCTp5uDNErO9qREptT9Rk0QA',
     }
   ],
   website_url: 'https://www.acluofnorthcarolina.org'

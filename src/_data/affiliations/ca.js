@@ -81,7 +81,7 @@ const data = {
     },
     ed: {
       headshot: '',
-      name: 'David Trijillo',
+      name: 'David Trujillo',
       pronouns: 'He, him, el',
       title: 'Executive Director'
     },
@@ -110,14 +110,14 @@ const data = {
       url: 'https://facebook.com/aclucalaction',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_calaction',
     },
     {
-      rank: 5,
+      rank: 3,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.net/@aclu_calaction',
     },
     {
       rank: 7,
@@ -125,7 +125,7 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/aclu_calaction',
     },

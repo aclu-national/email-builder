@@ -110,17 +110,17 @@ const data = {
       url: 'https://facebook.com/ACLUSD',
     },
     {
-      rank: 2,
+      rank: 3,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_southdakota',
     },
     {
-      rank: 4,
+      rank: 2,
       name: 'threads',
-      url: 'https://www.threads.com/@aclu_southdakota',
+      url: 'https://www.threads.net/@aclu_southdakota',
     },
     {
-      rank: 3,
+      rank: 4,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu_southdakota'
     },

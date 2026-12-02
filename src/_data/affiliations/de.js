@@ -100,39 +100,39 @@ const data = {
   },
   social: [
     {
-      rank: 4,
+      rank: 3,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclude.bsky.social',
     },
     {
-      rank: 1,
+      rank: 4,
       name: 'facebook',
       url: 'https://facebook.com/acludelaware',
     },
     {
-      rank: 2,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/acludelaware',
     },
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acludelaware',
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/ACLUdelaware',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'youtube',
-      url: 'https://www.youtube.com/user/ACLUDelaware',
+      url: 'https://www.youtube.com/channel/UC7-Z0xUnqyiWAvt3SRWELzA',
     }
   ],
   website_url: 'https://aclu-de.org'

@@ -105,14 +105,14 @@ const data = {
       url: 'https://bsky.app/profile/aclu.org',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
-      url: 'https://www.facebook.com/ACLU-of-Puerto-Rico-234423719991930',
+      url: 'https://www.facebook.com/ACLUPuertoRico',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
-      url: 'https://www.instagram.com/aclu_nationwide',
+      url: 'https://www.instagram.com/aclu.puertorico',
     },
     {
       rank: 5,
@@ -120,22 +120,22 @@ const data = {
       url: 'https://www.threads.net/@aclu_nationwide',
     },
     {
-      rank: 7,
+      rank: 4,
       name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
+      url: 'https://www.tiktok.com/@aclupr'
     },
     {
-      rank: 2,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/aclu',
     },
     {
-      rank: 4,
+      rank: 3,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@ACLUPuertoRico',
     }
   ],
-  website_url: 'https://www.aclu-pr.org/EN/Home.htm'
+  website_url: 'https://www.aclu-pr.org/es'
 };
 
 module.exports = data;

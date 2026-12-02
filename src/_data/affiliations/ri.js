@@ -105,9 +105,9 @@ const data = {
       url: 'https://bsky.app/profile/riaclu.bsky.social',
     },
     {
-      rank: 3,
+      rank: 4,
       name: 'facebook',
-      url: 'https://facebook.com/riaclu',
+      url: 'https://www.facebook.com/riaclu',
     },
     {
       rank: 2,
@@ -115,17 +115,17 @@ const data = {
       url: 'https://www.instagram.com/riaclu',
     },
     {
-      rank: 4,
+      rank: 3,
       name: 'threads',
       url: 'https://www.threads.com/@riaclu',
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
+      url: 'https://www.tiktok.com/@riaclu'
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/riaclu',
     },

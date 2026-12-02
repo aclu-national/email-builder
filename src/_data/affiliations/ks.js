@@ -52,7 +52,7 @@ const data = {
     comms: {
       headshot: '',
       name: 'Esmie Tseng',
-      pronouns: 'She, her , hers',
+      pronouns: 'She, her, hers',
       title: 'Communications Director'
     },
     custom1: {
@@ -93,31 +93,31 @@ const data = {
     },
     org: {
       headshot: '',
-      name: 'Leslie Butsch',
-      pronouns: 'She, her, hers',
+      name: '',
+      pronouns: '',
       title: 'Field Director'
     }
   },
   social: [
     {
-      rank: 6,
+      rank: 3,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclukansas.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/aclukansas',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/aclukansas',
     },
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclukansas',
     },
     {
       rank: 7,
@@ -125,14 +125,14 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 6,
       name: 'x',
       url: 'https://x.com/aclukansas',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@aclukansas',
     }
   ],
   website_url: 'https://www.aclukansas.org'

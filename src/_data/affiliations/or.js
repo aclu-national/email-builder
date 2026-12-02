@@ -100,24 +100,24 @@ const data = {
   },
   social: [
     {
-      rank: 2,
+      rank: 1,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclu-or.bsky.social',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofOregon',
     },
     {
-      rank: 1,
+      rank: 3,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_or',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclu_or',
     },
     {
       rank: 7,
@@ -130,7 +130,7 @@ const data = {
       url: 'https://x.com/aclu_or',
     },
     {
-      rank: 4,
+      rank: 5,
       name: 'youtube',
       url: 'https://www.youtube.com/user/ACLUofOregon',
     }

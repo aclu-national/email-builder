@@ -100,37 +100,37 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 4,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclu-nh.bsky.social',
     },
     {
-      rank: 1,
+      rank: 3,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofNH',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_nh',
     },
     {
-      rank: 5,
+      rank: 2,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclu_nh',
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/ACLU_NH',
     },
     {
-      rank: 4,
+      rank: 5,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }

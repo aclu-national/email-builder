@@ -105,12 +105,12 @@ const data = {
       url: 'https://bsky.app/profile/aclu.org',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'facebook',
       url: 'https://facebook.com/acluofvirginia',
     },
     {
-      rank: 1,
+      rank: 3,
       name: 'instagram',
       url: 'https://www.instagram.com/acluva',
     },
@@ -132,7 +132,7 @@ const data = {
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/@acluofvirginia8652',
+      url: 'https://www.youtube.com/@acluva',
     }
   ],
   website_url: 'https://acluva.org'

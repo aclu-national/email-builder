@@ -100,7 +100,7 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 5,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclu.org',
     },
@@ -115,22 +115,22 @@ const data = {
       url: 'https://www.instagram.com/aclunm',
     },
     {
-      rank: 5,
-      name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
-    },
-    {
-      rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
       rank: 2,
+      name: 'threads',
+      url: 'https://www.threads.com/@aclunm',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@aclunm'
+    },
+    {
+      rank: 6,
       name: 'x',
       url: 'https://x.com/ACLUNM',
     },
     {
-      rank: 4,
+      rank: 7,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }

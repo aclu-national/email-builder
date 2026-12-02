@@ -98,15 +98,6 @@ const data = {
       title: 'Organizing Director'
     }
   },
-  social: {
-    bluesky: '',
-    facebook_url: '',
-    instagram_url: '',
-    threads_url: '',
-    tiktok: '',
-    x_url: '',
-    youtube: ''
-  },
   social: [
     {
       rank: 5,
@@ -119,17 +110,17 @@ const data = {
       url: 'https://facebook.com/acluwyo',
     },
     {
-      rank: 2,
+      rank: 3,
       name: 'instagram',
       url: 'https://www.instagram.com/aclu_wyoming',
     },
     {
-      rank: 4,
+      rank: 2,
       name: 'threads',
-      url: 'https://www.threads.com/@aclu_wyoming',
+      url: 'https://www.threads.net/@aclu_wyoming',
     },
     {
-      rank: 3,
+      rank: 4,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu_wyoming'
     },

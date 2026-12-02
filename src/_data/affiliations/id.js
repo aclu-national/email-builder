@@ -100,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 3,
+      rank: 2,
       name: 'bluesky',
       url: 'https://bsky.app/profile/acluidaho.bsky.social',
     },
     {
-      rank: 4,
+      rank: 5,
       name: 'facebook',
       url: 'https://facebook.com/ACLUIdaho',
     },
@@ -115,12 +115,12 @@ const data = {
       url: 'https://www.instagram.com/acluidaho',
     },
     {
-      rank: 5,
+      rank: 3,
       name: 'threads',
       url: 'https://www.threads.com/@acluidaho',
     },
     {
-      rank: 2,
+      rank: 4,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu_idaho'
     },

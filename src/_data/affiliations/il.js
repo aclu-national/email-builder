@@ -100,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 5,
+      rank: 6,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclu.org',
     },
     {
-      rank: 3,
+      rank: 4,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofIllinois',
     },
@@ -120,19 +120,19 @@ const data = {
       url: 'https://www.threads.com/@acluofil',
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 7,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/acluofIL',
     },
     {
-      rank: 4,
+      rank: 3,
       name: 'youtube',
-      url: 'https://www.youtube.com/user/acluofil',
+      url: 'https://www.youtube.com/acluofil',
     }
   ],
   website_url: 'https://www.aclu-il.org'

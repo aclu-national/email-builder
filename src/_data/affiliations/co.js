@@ -98,28 +98,19 @@ const data = {
       title: 'Organizing Director'
     }
   },
-  social: {
-    bluesky: '',
-    facebook_url: '',
-    instagram_url: '',
-    threads_url: '',
-    tiktok: '',
-    x_url: '',
-    youtube: ''
-  },
   social: [
     {
-      rank: 6,
+      rank: 2,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/acluofcolorado.bsky.social',
     },
     {
-      rank: 1,
+      rank: 3,
       name: 'facebook',
       url: 'https://facebook.com/acluofcolorado',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofcolorado',
     },
@@ -141,7 +132,7 @@ const data = {
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@ACLUofColoradoYT',
     }
   ],
   website_url: 'https://aclu-co.org'

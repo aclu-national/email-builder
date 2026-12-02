@@ -105,19 +105,19 @@ const data = {
       url: 'https://bsky.app/profile/aclu.org',
     },
     {
-      rank: 1,
+      rank: 3,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofAlabama',
     },
     {
-      rank: 2,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofalabama',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'threads',
-      url: 'https://www.threads.net/@acluofalabama',
+      url: 'https://www.threads.com/@acluofalabama',
     },
     {
       rank: 7,
@@ -125,12 +125,12 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 4,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/aclualabama',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'youtube',
       url: 'https://www.youtube.com/@acluofalabama2512',
     }

@@ -1,6 +1,6 @@
 const data = {
-  address1: '1313 West Eighth Street',
-  address2: 'Los Angeles, CA 90017',
+  address1: 'P.O. Box 811370',
+  address2: 'Los Angeles, CA 90081',
   affiliation_name: 'ACLU of Southern California',
   donation_url: 'https://action.aclu.org/give/southern-california-join-renew-today?initms_aff=cs&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=cs&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
@@ -80,8 +80,8 @@ const data = {
       title: 'Chief Development Officer'
     },
     ed: {
-      headshot: 'https://media.sailthru.com/64d/1k3/a/o/5db211f9ad52d.jpg',
-      name: 'Hector Villagra',
+      headshot: '',
+      name: 'Chandra Bhatnagar',
       pronouns: 'He, him, his',
       title: 'Executive Director'
     },
@@ -97,15 +97,6 @@ const data = {
       pronouns: '',
       title: 'Organizing Director'
     }
-  },
-  social: {
-    bluesky: '',
-    facebook_url: '',
-    instagram_url: '',
-    threads_url: '',
-    tiktok: '',
-    x_url: '',
-    youtube: ''
   },
   social: [
     {
@@ -126,10 +117,10 @@ const data = {
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclu_socal',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclusocal'
     },
@@ -139,9 +130,9 @@ const data = {
       url: 'https://x.com/aclu_socal',
     },
     {
-      rank: 6,
+      rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@ACLUSoCal',
     }
   ],
   website_url: 'https://www.aclusocal.org'

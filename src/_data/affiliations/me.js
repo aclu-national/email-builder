@@ -80,7 +80,7 @@ const data = {
       title: 'Development Director'
     },
     ed: {
-      headshot: 'https://media.sailthru.com/64d/1k8/6/7/66632baf533b8.jpg',
+      headshot: 'https://media.sailthru.com/64d/1k9/8/f/689f99a586a71.jpg',
       name: 'Molly Curren Rowles',
       pronouns: 'She, her, hers',
       title: 'Executive Director'
@@ -120,19 +120,19 @@ const data = {
       url: 'https://www.threads.net/@aclu_nationwide',
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 4,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/ACLUMaine',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/user/MaineACLU',
     }
   ],
   website_url: 'https://www.aclumaine.org'

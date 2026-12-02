@@ -100,39 +100,39 @@ const data = {
   },
   social: [
     {
-      rank: 1,
+      rank: 5,
       name: 'bluesky',
       url: 'https://bsky.app/profile/acluaz.bsky.social',
     },
     {
-      rank: 2,
+      rank: 3,
       name: 'facebook',
       url: 'https://facebook.com/ACLUofArizona',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofarizona',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'threads',
       url: 'https://www.threads.com/@acluofarizona',
     },
     {
-      rank: 5,
+      rank: 2,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@acluaz'
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/ACLUaz',
     },
     {
-      rank: 7,
+      rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/user/ACLUofArizona',
+      url: 'https://www.youtube.com/@ACLUofArizona',
     }
   ],
   website_url: 'https://www.acluaz.org'

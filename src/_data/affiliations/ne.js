@@ -100,9 +100,9 @@ const data = {
   },
   social: [
     {
-      rank: 4,
+      rank: 5,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclune.bsky.social',
     },
     {
       rank: 2,
@@ -115,14 +115,14 @@ const data = {
       url: 'https://www.instagram.com/acluofne',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acluofne',
     },
     {
-      rank: 3,
+      rank: 6,
       name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
+      url: 'https://www.tiktok.com/@acluofne'
     },
     {
       rank: 7,
@@ -130,9 +130,9 @@ const data = {
       url: 'https://x.com/acluofne',
     },
     {
-      rank: 6,
+      rank: 3,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@aclunebraska',
     }
   ],
   website_url: 'https://www.aclunebraska.org'

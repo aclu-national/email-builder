@@ -105,7 +105,7 @@ const data = {
       url: 'https://bsky.app/profile/aclu-nj.org',
     },
     {
-      rank: 4,
+      rank: 5,
       name: 'facebook',
       url: 'https://facebook.com/aclunj',
     },
@@ -130,11 +130,12 @@ const data = {
       url: 'https://x.com/aclunj',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/channel/UCAQcSEW0eZ3xaGDvv_paCPQ/featured',
+      url: 'https://www.youtube.com/@acluofnewjersey2270',
     }
   ],
+  unsub_url: 'https://aclu.hosted.jacksonriverdev.com/content/email-pref-release-update-your-aclu-nj-email-preferences',
   website_url: 'https://www.aclu-nj.org'
 };
 

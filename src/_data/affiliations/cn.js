@@ -42,7 +42,7 @@ const data = {
     }
   },
   logo_width: '150',
-  privacy_url: 'https://www.aclunc.org/privacy-policy',
+  privacy_url: 'https://www.aclunorcal.org/privacy-statement/',
   signatures: {
     advo: {
       headshot: 'https://media.sailthru.com/64d/1k4/4/s/5ea8845e32d87.jpg',
@@ -99,15 +99,6 @@ const data = {
       title: 'Organizing Director'
     }
   },
-  social: {
-    bluesky: '',
-    facebook_url: '',
-    instagram_url: '',
-    threads_url: '',
-    tiktok: '',
-    x_url: '',
-    youtube: ''
-  },
   social: [
     {
       rank: 2,
@@ -125,17 +116,17 @@ const data = {
       url: 'https://www.instagram.com/aclu_norcal',
     },
     {
-      rank: 6,
+      rank: 5,
       name: 'threads',
       url: 'https://www.threads.net/@aclu_nationwide',
     },
     {
-      rank: 5,
+      rank: 7,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu.norcal'
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'x',
       url: 'https://x.com/aclu_norcal',
     },

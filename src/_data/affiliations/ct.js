@@ -100,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 2,
+      rank: 3,
       name: 'bluesky',
       url: 'https://bsky.app/profile/acluct.bsky.social',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/aclu.connecticut',
     },
@@ -115,9 +115,9 @@ const data = {
       url: 'https://www.instagram.com/acluct',
     },
     {
-      rank: 7,
+      rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acluct',
     },
     {
       rank: 4,
@@ -125,14 +125,14 @@ const data = {
       url: 'https://www.tiktok.com/@acluct'
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/acluct',
     },
     {
-      rank: 5,
+      rank: 6,
       name: 'youtube',
-      url: 'https://www.youtube.com/channel/UCwH4g-iMEG-MUX71Adnzqgw',
+      url: 'https://www.youtube.com/@aclu_ct',
     }
   ],
   website_url: 'https://www.acluct.org'

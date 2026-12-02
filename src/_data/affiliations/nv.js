@@ -100,7 +100,7 @@ const data = {
   },
   social: [
     {
-      rank: 4,
+      rank: 5,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclunv.bsky.social',
     },
@@ -115,7 +115,7 @@ const data = {
       url: 'https://www.instagram.com/aclunv',
     },
     {
-      rank: 6,
+      rank: 7,
       name: 'threads',
       url: 'https://www.threads.net/@aclu_nationwide',
     },
@@ -125,12 +125,12 @@ const data = {
       url: 'https://www.tiktok.com/@aclunv'
     },
     {
-      rank: 7,
+      rank: 6,
       name: 'x',
       url: 'https://x.com/aclunv',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'youtube',
       url: 'https://www.youtube.com/@ACLUNV',
     }

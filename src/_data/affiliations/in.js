@@ -105,12 +105,12 @@ const data = {
       url: 'https://bsky.app/profile/acluindiana.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/ACLUindiana',
     },
     {
-      rank: 2,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/acluindiana',
     },
@@ -120,7 +120,7 @@ const data = {
       url: 'https://www.threads.com/@acluindiana',
     },
     {
-      rank: 7,
+      rank: 5,
       name: 'tiktok',
       url: 'https://www.tiktok.com/@aclu'
     },
@@ -130,9 +130,9 @@ const data = {
       url: 'https://x.com/ACLUIndiana',
     },
     {
-      rank: 5,
+      rank: 7,
       name: 'youtube',
-      url: 'https://www.youtube.com/@acluofindiana7301',
+      url: 'https://www.youtube.com/channel/UCKCIxBJDB8ixMlVYo9tgajg',
     }
   ],
   website_url: 'https://www.aclu-in.org'
