@@ -2,7 +2,7 @@ const data = {
   address1: '505 Fifth Ave., Suite 808',
   address2: 'Des Moines, IA 50309',
   affiliation_name: 'ACLU of Iowa',
-  donation_url: 'https://action.aclu.org/give/iowa-join-renew-today?initms_aff=ia&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ia&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/iowa-join-renew-today?initms_aff=ia&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ia&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -102,7 +102,7 @@ const data = {
     {
       rank: 6,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclum.bsky.social',
     },
     {
       rank: 1,
@@ -110,14 +110,14 @@ const data = {
       url: 'https://facebook.com/acluofiowa',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofiowa',
     },
     {
-      rank: 5,
+      rank: 3,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acluofiowa',
     },
     {
       rank: 7,
@@ -125,14 +125,14 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/ACLUiowa',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@acluofiowa',
     }
   ],
   website_url: 'https://www.aclu-ia.org'

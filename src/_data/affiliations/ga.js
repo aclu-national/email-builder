@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 570738',
   address2: 'Atlanta, GA 30357',
   affiliation_name: 'ACLU of Georgia',
-  donation_url: 'https://action.aclu.org/give/georgia-join-renew-today?initms_aff=ga&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ga&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/georgia-join-renew-today?initms_aff=ga&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ga&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -100,7 +100,7 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 5,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclu.org',
     },
@@ -110,27 +110,27 @@ const data = {
       url: 'https://facebook.com/ACLUofGA',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/acluofga',
     },
     {
-      rank: 5,
+      rank: 3,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@acluofga',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@acluofga'
     },
     {
       rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
-      rank: 2,
       name: 'x',
       url: 'https://x.com/acluofga',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }

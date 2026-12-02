@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 566',
   address2: 'Albuquerque, NM 87103',
   affiliation_name: 'ACLU of New Mexico',
-  donation_url: 'https://action.aclu.org/give/new-mexico-join-renew-today?initms_aff=nm&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=nm&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/new-mexico-join-renew-today?initms_aff=nm&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=nm&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -100,7 +100,7 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 5,
       name: 'bluesky',
       url: 'https://bsky.app/profile/aclu.org',
     },
@@ -115,22 +115,22 @@ const data = {
       url: 'https://www.instagram.com/aclunm',
     },
     {
-      rank: 5,
-      name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
-    },
-    {
-      rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
       rank: 2,
+      name: 'threads',
+      url: 'https://www.threads.com/@aclunm',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@aclunm'
+    },
+    {
+      rank: 6,
       name: 'x',
       url: 'https://x.com/ACLUNM',
     },
     {
-      rank: 4,
+      rank: 7,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }
