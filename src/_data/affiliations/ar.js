@@ -2,9 +2,7 @@ const data = {
   address1: '904 West 2nd Street',
   address2: 'Little Rock, AR 72201',
   affiliation_name: 'ACLU of Arkansas',
-  donation_url: 'https://action.aclu.org/give/arkansas-join-renew-today?initms_aff=ar&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ar&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
-  facebook_url: 'https://www.facebook.com/ACLUArkansas',
-  instagram_url: 'https://www.instagram.com/acluofarkansas',
+  donation_url: 'https://action.aclu.org/give/arkansas-join-renew-today?initms_aff=ar&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ar&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -82,7 +80,7 @@ const data = {
       title: 'Development Director'
     },
     ed: {
-      headshot: 'https://media.sailthru.com/64d/1k3/b/8/5dc58b034237f.jpg',
+      headshot: 'https://media.sailthru.com/64d/1k9/9/9/68c09087ba6cc.png',
       name: 'Holly Dickson',
       pronouns: 'She, her, hers',
       title: 'Executive Director'
@@ -102,12 +100,12 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 1,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/acluarkansas.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://www.facebook.com/ACLUArkansas',
     },
@@ -117,9 +115,9 @@ const data = {
       url: 'https://www.instagram.com/acluofarkansas',
     },
     {
-      rank: 5,
+      rank: 4,
       name: 'threads',
-      url: 'https://www.threads.net/@acluofarkansas',
+      url: 'https://www.threads.com/@acluofarkansas',
     },
     {
       rank: 7,
@@ -127,12 +125,12 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 5,
       name: 'x',
       url: 'https://x.com/ArkansasACLU',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'youtube',
       url: 'https://www.youtube.com/aclu',
     }

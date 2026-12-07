@@ -2,7 +2,7 @@ const data = {
   address1: 'One Center Plaza, Suite 850',
   address2: 'Boston, MA 02108',
   affiliation_name: 'ACLU of Massachusetts',
-  donation_url: 'https://action.aclu.org/give/massachusetts-join-renew-today?initms_aff=ma&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ma&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/massachusetts-join-renew-today?initms_aff=ma&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ma&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   facebook_url: 'https://www.facebook.com/',
   instagram_url: 'https://www.instagram.com/',
   logo: {
@@ -102,12 +102,12 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 1,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclum.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/aclumass',
     },
@@ -117,24 +117,24 @@ const data = {
       url: 'https://www.instagram.com/aclu_mass',
     },
     {
-      rank: 5,
+      rank: 6,
       name: 'threads',
       url: 'https://www.threads.net/@aclu_nationwide',
     },
     {
-      rank: 7,
+      rank: 5,
       name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
+      url: 'https://www.tiktok.com/@aclu_ma'
     },
     {
-      rank: 2,
+      rank: 7,
       name: 'x',
       url: 'https://x.com/aclu_mass',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/c/ACLUMASS1/channels',
     }
   ],
   website_url: 'https://www.aclum.org'

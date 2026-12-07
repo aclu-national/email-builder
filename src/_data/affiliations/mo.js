@@ -2,7 +2,7 @@ const data = {
   address1: '906 Olive St',
   address2: 'St. Louis, MO 63101',
   affiliation_name: 'ACLU of Missouri',
-  donation_url: 'https://action.aclu.org/give/missouri-join-renew-today?initms_aff=mo&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=mo&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/missouri-join-renew-today?initms_aff=mo&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=mo&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -80,9 +80,9 @@ const data = {
       title: 'Director of Development'
     },
     ed: {
-      headshot: 'https://media.sailthru.com/64d/1k4/3/9/5e66622b9fbfd.jpg',
+      headshot: 'https://media.sailthru.com/64d/1k8/8/7/66b3e01f535cc.png',
       name: 'Luz María Henríquez',
-      pronouns: 'She, her, ',
+      pronouns: 'She, her, hers',
       title: 'Executive Director'
     },
     legal: {
@@ -100,9 +100,9 @@ const data = {
   },
   social: [
     {
-      rank: 6,
+      rank: 3,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclumo.bsky.social',
     },
     {
       rank: 1,
@@ -110,29 +110,29 @@ const data = {
       url: 'https://facebook.com/ACLUMO',
     },
     {
-      rank: 3,
+      rank: 2,
       name: 'instagram',
       url: 'https://www.instagram.com/aclumo',
     },
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclumo',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@aclu_mo'
     },
     {
       rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
-      rank: 2,
       name: 'x',
       url: 'https://x.com/aclu_mo',
     },
     {
-      rank: 4,
+      rank: 6,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/user/aclumo',
     }
   ],
   website_url: 'https://www.aclu-mo.org'

@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 13048',
   address2: 'Overland Park, KS 66282',
   affiliation_name: 'ACLU of Kansas',
-  donation_url: 'https://action.aclu.org/give/kansas-join-renew-today?initms_aff=ks&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ks&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/kansas-join-renew-today?initms_aff=ks&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ks&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -52,7 +52,7 @@ const data = {
     comms: {
       headshot: '',
       name: 'Esmie Tseng',
-      pronouns: 'She, her , hers',
+      pronouns: 'She, her, hers',
       title: 'Communications Director'
     },
     custom1: {
@@ -93,31 +93,31 @@ const data = {
     },
     org: {
       headshot: '',
-      name: 'Leslie Butsch',
-      pronouns: 'She, her, hers',
+      name: '',
+      pronouns: '',
       title: 'Field Director'
     }
   },
   social: [
     {
-      rank: 6,
+      rank: 3,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/aclukansas.bsky.social',
     },
     {
-      rank: 1,
+      rank: 2,
       name: 'facebook',
       url: 'https://facebook.com/aclukansas',
     },
     {
-      rank: 3,
+      rank: 1,
       name: 'instagram',
       url: 'https://www.instagram.com/aclukansas',
     },
     {
       rank: 5,
       name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
+      url: 'https://www.threads.com/@aclukansas',
     },
     {
       rank: 7,
@@ -125,14 +125,14 @@ const data = {
       url: 'https://www.tiktok.com/@aclu'
     },
     {
-      rank: 2,
+      rank: 6,
       name: 'x',
       url: 'https://x.com/aclukansas',
     },
     {
       rank: 4,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@aclukansas',
     }
   ],
   website_url: 'https://www.aclukansas.org'

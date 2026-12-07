@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 20706',
   address2: 'Cheyenne, WY 82003',
   affiliation_name: 'ACLU of Wyoming',
-  donation_url: 'https://action.aclu.org/give/wyoming-join-renew-today?initms_aff=wy&initms_chan=eml&utm_medium=eml&initms=25XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=25XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=wy&ms_chan=eml&ms=25XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/wyoming-join-renew-today?initms_aff=wy&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=wy&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
   logo: {
     custom: {
       size: '200',
@@ -98,20 +98,11 @@ const data = {
       title: 'Organizing Director'
     }
   },
-  social: {
-    bluesky: '',
-    facebook_url: '',
-    instagram_url: '',
-    threads_url: '',
-    tiktok: '',
-    x_url: '',
-    youtube: ''
-  },
   social: [
     {
-      rank: 6,
+      rank: 5,
       name: 'bluesky',
-      url: 'https://bsky.app/profile/aclu.org',
+      url: 'https://bsky.app/profile/acluwyoming.bsky.social',
     },
     {
       rank: 1,
@@ -124,24 +115,24 @@ const data = {
       url: 'https://www.instagram.com/aclu_wyoming',
     },
     {
-      rank: 5,
-      name: 'threads',
-      url: 'https://www.threads.net/@aclu_nationwide',
-    },
-    {
-      rank: 7,
-      name: 'tiktok',
-      url: 'https://www.tiktok.com/@aclu'
-    },
-    {
       rank: 2,
+      name: 'threads',
+      url: 'https://www.threads.net/@aclu_wyoming',
+    },
+    {
+      rank: 4,
+      name: 'tiktok',
+      url: 'https://www.tiktok.com/@aclu_wyoming'
+    },
+    {
+      rank: 6,
       name: 'x',
       url: 'https://x.com/ACLUWYO',
     },
     {
-      rank: 4,
+      rank: 7,
       name: 'youtube',
-      url: 'https://www.youtube.com/aclu',
+      url: 'https://www.youtube.com/@ACLUWYO',
     }
   ],
   website_url: 'https://www.aclu-wy.org'
