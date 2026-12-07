@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.15.0](https://github.com/aclu-national/email-builder/compare/v1.14.0...v1.15.0) (2026-12-07)
+
+
+### Features
+
+* **components:** create membership card ([#80](https://github.com/aclu-national/email-builder/issues/80)) ([cb4f63e](https://github.com/aclu-national/email-builder/commit/cb4f63ee6d006807e838813a1c1d2b46aebb7911))
+
 # [1.14.0](https://github.com/aclu-national/email-builder/compare/v1.13.0...v1.14.0) (2025-10-16)
 
 
