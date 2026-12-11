@@ -2,7 +2,7 @@ const data = {
   address1: '2966 Woodward Avenue',
   address2: 'Detroit MI, 48201',
   affiliation_name: 'ACLU of Michigan',
-  donation_url: 'https://action.aclu.org/give/michigan-join-renew-today?initms_aff=mi&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=mi&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/michigan-join-renew-today?initms_aff=mi&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-mi-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-mi-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=mi&ms_chan=eml&ms=dd-na-sail-gradead-mi-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -135,6 +135,10 @@ const data = {
       url: 'https://www.youtube.com/@ACLUofMichigan',
     }
   ],
+  unsub: {
+    referral: 'mi',
+    slug: 'mi'
+  },
   website_url: 'https://www.aclumich.org'
 };
 

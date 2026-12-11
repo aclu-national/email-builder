@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 3952',
   address2: 'Charleston, WV 25339',
   affiliation_name: 'ACLU of West Virginia',
-  donation_url: 'https://action.aclu.org/give/west-virginia-join-renew-today?initms_aff=wv&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=wv&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/west-virginia-join-renew-today?initms_aff=wv&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-wv-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-wv-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=wv&ms_chan=eml&ms=dd-na-sail-gradead-wv-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -135,6 +135,10 @@ const data = {
       url: 'https://www.youtube.com/aclu',
     }
   ],
+  unsub: {
+    referral: 'wv',
+    slug: 'wv'
+  },
   website_url: 'https://acluwv.org'
 };
 

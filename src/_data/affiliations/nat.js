@@ -2,7 +2,7 @@ const data = {
   address1: '125 Broad St.',
   address2: 'New York, NY 10004',
   affiliation_name: 'ACLU',
-  donation_url: 'https://action.aclu.org/give/protect-rights-freedoms-we-believe-4-multistep?initms_aff=nat&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=nat&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/protect-rights-freedoms-we-believe-4-multistep?initms_aff=nat&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-nat-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-nat-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=nat&ms_chan=eml&ms=dd-na-sail-gradead-nat-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -143,7 +143,10 @@ const data = {
       url: 'https://www.youtube.com/aclu',
     }
   ],
-  unsub_url: 'https://aclu.hosted.jacksonriverdev.com/content/email-pref-release-update-your-aclu-action-email-preferences',
+  unsub: {
+    referral: 'ActionNational',
+    slug: 'action-national'
+  },
   website_url: 'https://www.aclu.org'
 };
 
