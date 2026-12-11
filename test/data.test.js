@@ -17,6 +17,8 @@ const requiredKeys = [
 	"signatures.ed.title",
 	"signatures.legal.title",
 	"signatures.org.title",
+	"unsub.referral",
+	"unsub.slug",
 	];
 
 const expectedTitles = {
@@ -176,13 +178,20 @@ fs.readdirSync(affiliationsDir).forEach((file) => {
 		});
 
 		describe("check donation url date", () => {
-    test("donation_url contains current year followed by 'XXXX'", () => {
-        const currentYear = new Date().getFullYear().toString().slice(2); // Get the last two digits of the current year
-        const pattern = new RegExp(currentYear + 'XXXX', 'g');
-        const matches = data.donation_url.match(pattern);
-        expect(matches).not.toBeNull();
-    });
-});
+			test("donation_url contains the 'yyMMdd' date placeholder", () => {
+				expect(data.donation_url).toContain("yyMMdd");
+			});
+		});
+
+		describe("check unsub values", () => {
+			test("unsub slug and referral are non-empty strings", () => {
+				expect(data.unsub).toBeDefined();
+				expect(typeof data.unsub.slug).toBe("string");
+				expect(data.unsub.slug).not.toBe("");
+				expect(typeof data.unsub.referral).toBe("string");
+				expect(data.unsub.referral).not.toBe("");
+			});
+		});
 
 	});
 });

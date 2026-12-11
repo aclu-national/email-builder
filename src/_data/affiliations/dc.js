@@ -2,7 +2,7 @@ const data = {
   address1: '529 14th Street NW, Ste 420',
   address2: 'Washington, D.C. 20045',
   affiliation_name: 'ACLU of the District of Columbia',
-  donation_url: 'https://action.aclu.org/give/district-columbia-join-renew-today?initms_aff=dc&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=dc&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/district-columbia-join-renew-today?initms_aff=dc&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-dc-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-dc-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=dc&ms_chan=eml&ms=dd-na-sail-gradead-dc-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -135,6 +135,10 @@ const data = {
       url: 'https://www.youtube.com/@acludc',
     }
   ],
+  unsub: {
+    referral: 'dc',
+    slug: 'dc'
+  },
   website_url: 'https://www.acludc.org'
 };
 

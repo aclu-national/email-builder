@@ -2,7 +2,7 @@ const data = {
   address1: '39 Drumm Street',
   address2: 'San Francisco, CA 94111',
   affiliation_name: 'ACLU of Northern California',
-  donation_url: 'https://action.aclu.org/give/northern-california-join-renew-today?initms_aff=cn&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=cn&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/northern-california-join-renew-today?initms_aff=cn&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-cn-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-cn-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=cn&ms_chan=eml&ms=dd-na-sail-gradead-cn-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -136,6 +136,10 @@ const data = {
       url: 'https://www.youtube.com/@aclunc',
     }
   ],
+  unsub: {
+    referral: 'cn',
+    slug: 'cn'
+  },
   website_url: 'https://www.aclunc.org'
 };
 

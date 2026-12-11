@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 20706',
   address2: 'Cheyenne, WY 82003',
   affiliation_name: 'ACLU of Wyoming',
-  donation_url: 'https://action.aclu.org/give/wyoming-join-renew-today?initms_aff=wy&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=wy&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/wyoming-join-renew-today?initms_aff=wy&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-wy-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-wy-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=wy&ms_chan=eml&ms=dd-na-sail-gradead-wy-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -135,6 +135,10 @@ const data = {
       url: 'https://www.youtube.com/@ACLUWYO',
     }
   ],
+  unsub: {
+    referral: 'wy',
+    slug: 'wy'
+  },
   website_url: 'https://www.aclu-wy.org'
 };
 

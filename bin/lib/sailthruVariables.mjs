@@ -4,11 +4,14 @@ const sailthruVariables = `
 {address1 = data[affiliation]["address1"]}
 {address2 = data[affiliation]["address2"]}
 {donation_url = data[affiliation]["donation_url"]}
+{donation_url_test = replace(replace(replace(data[affiliation]["donation_url"], '{sb_query_string_encrypted}', sb_query_string_encrypted), '{sb_gift_string_encrypted}', sb_gift_string_encrypted), 'yyMMdd', date('yyMMdd', time("now")))}
 {privacy_url = data[affiliation]["privacy_url"]}
 
 {youtube_url = data[affiliation]['social']["youtube"]}
 {website_url = data[affiliation]["website_url"]}
+
 {email_pref = "https://action.aclu.org/preference-center/aclu-" + affiliation + "-email-preference?eid=" + email_id + "&referral=" + affiliation + "&unsub_url=" + optout_confirm_url}
+{email_pref_test = "https://action.aclu.org/preference-center/aclu-" + data[affiliation]["unsub"]["slug"] + "-email-preference?eid=" + email_id + "&referral=" + data[affiliation]["unsub"]["referral"] + "&unsub_url=" + optout_confirm_url}
 {ca_email_pref = "https://action.aclu.org/preference-center/aclu-action-national-email-preference?&eid={email_id}&referral=ActionNational&unsub_url={optout_confirm_url}"}
 {unsub_url = data[affiliation]["unsub_url"]}
 

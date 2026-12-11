@@ -2,7 +2,7 @@ const data = {
   address1: '1057 W. Fireweed Lane, Suite 207',
   address2: 'Anchorage, AK 99052',
   affiliation_name: 'ACLU of Alaska',
-  donation_url: 'https://action.aclu.org/give/alaska-join-renew-today?initms_aff=ak&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=ak&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/alaska-join-renew-today?initms_aff=ak&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-ak-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-ak-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=ak&ms_chan=eml&ms=dd-na-sail-gradead-ak-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -136,6 +136,10 @@ const data = {
     }
   ],
   testing: '',
+  unsub: {
+    referral: 'ak',
+    slug: 'ak'
+  },
   website_url: 'https://www.acluak.org'
 };
 

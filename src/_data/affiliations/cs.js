@@ -2,7 +2,7 @@ const data = {
   address1: 'P.O. Box 811370',
   address2: 'Los Angeles, CA 90081',
   affiliation_name: 'ACLU of Southern California',
-  donation_url: 'https://action.aclu.org/give/southern-california-join-renew-today?initms_aff=cs&initms_chan=eml&utm_medium=eml&initms=26XXXX_affcampaign_footerdonate_gradead_sail&utm_source=sail&utm_campaign=affcampaign&utm_content=26XXXX_civilliberties_footerdonate_gradead&af={sb_query_string_encrypted}&ms_aff=cs&ms_chan=eml&ms=26XXXX_affcampaign_footerdonate_gradead_sail',
+  donation_url: 'https://action.aclu.org/give/southern-california-join-renew-today?initms_aff=cs&initms_chan=eml&utm_medium=eml&initms=dd-na-sail-gradead-cs-yyMMdd_footer-civilliberties-na-affcampaign&utm_source=sail&utm_campaign=affcampaign&utm_content=dd-na-sail-gradead-cs-yyMMdd_footer-civilliberties-na-affcampaign&af={sb_query_string_encrypted}&gs={sb_gift_string_encrypted}&ms_aff=cs&ms_chan=eml&ms=dd-na-sail-gradead-cs-yyMMdd_footer-civilliberties-na-affcampaign',
   logo: {
     custom: {
       size: '200',
@@ -135,6 +135,10 @@ const data = {
       url: 'https://www.youtube.com/@ACLUSoCal',
     }
   ],
+  unsub: {
+    referral: 'cs',
+    slug: 'cs'
+  },
   website_url: 'https://www.aclusocal.org'
 };
 
