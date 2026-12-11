@@ -78,6 +78,63 @@
 		font-weight: 400 !important;
 	}
 
+	/* STYLES FOR TIMELINE */
+	.timeline {
+		/* width: 100%; */
+		margin: auto 10px;
+	}
+
+	.line-cell {
+		width: 30px;
+		padding-left: 10px;
+		position: relative;
+		vertical-align: top;
+	}
+
+	.line {
+		position: absolute;
+		left: 50%;
+		top: 0;
+		bottom: 0;
+		width: 2px;
+		background-color: #ccc;
+		transform: translateX(-50%);
+	}
+
+	.circle {
+		position: absolute;
+		left: 50%;
+		top: 13px;
+		width: 15px;
+		height: 15px;
+		background-color: #0055aa;
+		border-radius: 50%;
+		transform: translateX(-50%);
+		z-index: 1;
+	}
+
+	.event-content {
+		padding: 10px;
+		border-bottom: 1px solid #eee;
+		text-align: left;
+	}
+
+	.event-content h3 {
+		margin-bottom: 5px;
+	}
+
+	.event-subtext {
+		font-size: 0.8em;
+		color: #777;
+		margin-top: 10px;
+	}
+	.event-image {
+		width: 100%;;
+		height: auto;
+		margin-bottom: 10px;
+	}
+	/* STYLES FOR TIMELINE */
+
 	@media screen and (max-width: 480px) {
 		table.email-wrapper {
 			width: 100% !important;
